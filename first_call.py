@@ -13,6 +13,4 @@ response = client.chat.completions.create(
     messages=envio,
     temperature=1
 )
-print(response.choices[0].message.content)
-print(response.usage.total_tokens)
-print(response.choices[0].finish_reason)
+print(response)

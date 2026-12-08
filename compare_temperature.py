@@ -8,7 +8,7 @@ temperaturas = [0, 1, 2]
 pregunta = input("Necesitas unos nombres para... Escribe: ")
 while pregunta != "salir":
     envio = [
-        {"role": "system", "content": "Tu objetivo es responder con un nombre para lo que se solicita, sin explicaciones."},
+        {"role": "system", "content": "responde a lo que se solicita sin explicaciones."},
         {"role": "user", "content": pregunta}
     ]
     for temp in temperaturas:
