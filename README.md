@@ -8,6 +8,7 @@ Mis primeros pasos con la API de OpenAI, siguiendo el proyecto de [roadmap.sh](h
 - `chat.py` → chat en bucle (sin memoria)
 - `compare_temperature.py` → misma pregunta con temperature 0, 1 y 2
 - `chat_memoria.py` → chat que recuerda la conversación
+- `chat_herramientas.py` → chat con memoria que puede usar una herramienta (consultar la hora)
 
 ## Cómo usarlo
 
