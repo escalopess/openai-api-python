@@ -1,6 +1,6 @@
 # OpenAI API en Python
 
-Mis primeros pasos con la API de OpenAI, siguiendo el proyecto de [roadmap.sh](https://roadmap.sh/projects/openai-api-python).
+Primeros pasos con la API de OpenAI.
 
 ## Archivos
 
